@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T15:55:35Z",
+  "updated_at": "2026-11-30T19:52:45Z",
   "statuses": [
     "DISCOVERED",
     "UNDER_REVIEW",
@@ -69,7 +69,7 @@
       ],
       "errors": [],
       "notes": "P005 (fluido invisibile senza profumo) non presente in sitemap: solo varianti colorata/edizione limitata/oil control.",
-      "last_run": "2026-11-29T15:55:35Z",
+      "last_run": "2026-11-30T19:52:45Z",
       "last_run_summary": {
         "OK": 4,
         "PREZZO NON VERIFICATO": 1
@@ -88,7 +88,7 @@
         "P005"
       ],
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T15:55:35Z",
+      "last_success": "2026-11-30T19:52:45Z",
       "activated_at": "2026-11-18T08:56:49Z",
       "activation_evidence": {
         "product_id": "P001",
@@ -162,7 +162,7 @@
       ],
       "errors": [],
       "notes": "Sitemap molto grande (78 file prodotto): scansione sitemap solo settimanale. La pagina IT981401019 è Lipikar AP+M 200 ml (non 400). P002 400 ml = IT979265434.",
-      "last_run": "2026-11-29T15:55:35Z",
+      "last_run": "2026-11-30T19:52:45Z",
       "last_run_summary": {
         "OK": 4,
         "PREZZO NON VERIFICATO": 1
@@ -181,7 +181,7 @@
         "P005"
       ],
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T15:55:35Z",
+      "last_success": "2026-11-30T19:52:45Z",
       "activated_at": "2026-11-18T08:56:49Z",
       "activation_evidence": {
         "product_id": "P001",
@@ -405,7 +405,7 @@
       ],
       "errors": [],
       "notes": "Catalogo con slug identici a meafarma.it. Due URL candidati per Lipocrema 50 ml: da disambiguare con il Minsan.",
-      "last_run": "2026-11-29T15:55:35Z",
+      "last_run": "2026-11-30T19:52:45Z",
       "last_run_summary": {
         "OK": 5
       },
@@ -424,7 +424,7 @@
         "P005"
       ],
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T15:55:35Z",
+      "last_success": "2026-11-30T19:52:45Z",
       "activated_at": "2026-11-18T08:56:49Z",
       "activation_evidence": {
         "product_id": "P001",
@@ -718,7 +718,7 @@
       ],
       "errors": [],
       "notes": "La pagina 'informazioni-di-spedizione' è esclusa da robots.txt: costi di spedizione da configurare manualmente da fonte consentita.",
-      "last_run": "2026-11-29T15:55:35Z",
+      "last_run": "2026-11-30T19:52:45Z",
       "last_run_summary": {
         "OK": 5
       },
@@ -737,7 +737,7 @@
         "P005"
       ],
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T15:55:35Z",
+      "last_success": "2026-11-30T19:52:45Z",
       "activated_at": "2026-11-18T08:56:49Z",
       "activation_evidence": {
         "product_id": "P001",
@@ -807,7 +807,7 @@
       ],
       "errors": [],
       "notes": "Nessun JSON-LD Product: prezzo da meta product:price:amount + HTML. EAN presente nell'URL prodotto.",
-      "last_run": "2026-11-29T15:55:35Z",
+      "last_run": "2026-11-30T19:52:45Z",
       "last_run_summary": {
         "OK": 5
       },
@@ -826,7 +826,7 @@
         "P005"
       ],
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T15:55:35Z",
+      "last_success": "2026-11-30T19:52:45Z",
       "activated_at": "2026-11-18T08:56:49Z",
       "activation_evidence": {
         "product_id": "P001",
@@ -886,7 +886,7 @@
       "products_verified_on_page": [],
       "errors": [],
       "notes": "Solo HTML, nessun dato strutturato. Spedizione gratuita dichiarata in homepage 'a partire da € 79,90' (da verificare). Non vende P002, P003, P004.",
-      "last_run": "2026-11-29T15:55:35Z",
+      "last_run": "2026-11-30T19:52:45Z",
       "last_run_summary": {
         "OK": 2,
         "NON TROVATO": 3
@@ -900,7 +900,7 @@
         "P005"
       ],
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T15:55:35Z",
+      "last_success": "2026-11-30T19:52:45Z",
       "activated_at": "2026-11-18T08:56:49Z",
       "activation_evidence": {
         "product_id": "P001",
@@ -974,7 +974,7 @@
       ],
       "errors": [],
       "notes": "JSON-LD completo con EAN (gtin13) e Minsan (sku): fonte migliore per la verifica degli identificativi.",
-      "last_run": "2026-11-29T15:55:35Z",
+      "last_run": "2026-11-30T19:52:45Z",
       "last_run_summary": {
         "OK": 5
       },
@@ -993,7 +993,7 @@
         "P005"
       ],
       "consecutive_failures": 0,
-      "last_success": "2026-11-29T15:55:35Z",
+      "last_success": "2026-11-30T19:52:45Z",
       "activated_at": "2026-11-18T08:56:49Z",
       "activation_evidence": {
         "product_id": "P001",
@@ -2980,11 +2980,13 @@
       ],
       "structured_data": null,
       "tos": null,
-      "last_verified": "2026-11-23T18:50:59Z",
-      "scraper_status": "NO_SCRAPER",
+      "last_verified": "2026-11-30T19:48:37Z",
+      "scraper_status": "PROBE_NONE",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "nessun URL candidato da sitemap/ricerca"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -3020,7 +3022,149 @@
           "status": "UNDER_REVIEW",
           "reason": "verifica automatica della scoperta"
         }
-      ]
+      ],
+      "jsonld_compatibility": "NONE",
+      "probe": {
+        "at": "2026-11-30T19:48:37Z",
+        "compatibility": "NONE",
+        "reason": "nessuno dei 5 prodotti trovato con dati strutturati affidabili",
+        "requests": 19,
+        "budget": 25,
+        "budget_exhausted": false,
+        "search_url_template": null,
+        "sitemaps_used": [
+          "https://farmaciamusto.it/sitemap.xml"
+        ],
+        "paths_used": [
+          "/",
+          "/catalogsearch/result/",
+          "/index.php",
+          "/ricerca",
+          "/search",
+          "/sitemap.xml"
+        ],
+        "products_found": [],
+        "products_not_found": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005"
+        ],
+        "examples": [],
+        "errors": [
+          "nessun URL candidato da sitemap/ricerca"
+        ],
+        "offers": [
+          {
+            "product_id": "P001",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "1000 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P002",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "400 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P003",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "100 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P004",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "100 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P005",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "50 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          }
+        ],
+        "urls_fetched": [
+          "https://farmaciamusto.it/sitemap.xml",
+          "https://farmaciamusto.it/",
+          "https://farmaciamusto.it/search?q=xemose+olio+detergente+1l",
+          "https://farmaciamusto.it/?s=xemose+olio+detergente+1l",
+          "https://farmaciamusto.it/catalogsearch/result/?q=xemose+olio+detergente+1l",
+          "https://farmaciamusto.it/ricerca?q=xemose+olio+detergente+1l",
+          "https://farmaciamusto.it/search?search=xemose+olio+detergente+1l",
+          "https://farmaciamusto.it/index.php?route=product/search&search=xemose+olio+detergente+1l",
+          "https://farmaciamusto.it/ricerca?controller=search&s=xemose+olio+detergente+1l"
+        ]
+      },
+      "products_found": []
     },
     {
       "id": "farmaciaalaibac",
@@ -3098,11 +3242,14 @@
       ],
       "structured_data": null,
       "tos": null,
-      "last_verified": "2026-11-23T18:50:59Z",
-      "scraper_status": "NO_SCRAPER",
+      "last_verified": "2026-11-30T19:48:37Z",
+      "scraper_status": "PROBE_NONE",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "nessun URL candidato da sitemap/ricerca",
+        "pattern di ricerca vietato da robots.txt: /?s={q}"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -3146,7 +3293,152 @@
           "status": "UNDER_REVIEW",
           "reason": "verifica automatica della scoperta"
         }
-      ]
+      ],
+      "jsonld_compatibility": "NONE",
+      "probe": {
+        "at": "2026-11-30T19:48:37Z",
+        "compatibility": "NONE",
+        "reason": "nessuno dei 5 prodotti trovato con dati strutturati affidabili",
+        "requests": 18,
+        "budget": 25,
+        "budget_exhausted": false,
+        "search_url_template": null,
+        "sitemaps_used": [
+          "https://www.alfarma14snc.it/post-sitemap.xml",
+          "https://www.alfarma14snc.it/page-sitemap.xml"
+        ],
+        "paths_used": [
+          "/",
+          "/catalogsearch/result/",
+          "/index.php",
+          "/page-sitemap.xml",
+          "/post-sitemap.xml",
+          "/ricerca",
+          "/search"
+        ],
+        "products_found": [],
+        "products_not_found": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005"
+        ],
+        "examples": [],
+        "errors": [
+          "nessun URL candidato da sitemap/ricerca",
+          "pattern di ricerca vietato da robots.txt: /?s={q}"
+        ],
+        "offers": [
+          {
+            "product_id": "P001",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "1000 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P002",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "400 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P003",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "100 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P004",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "100 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P005",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "50 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          }
+        ],
+        "urls_fetched": [
+          "https://www.alfarma14snc.it/post-sitemap.xml",
+          "https://www.alfarma14snc.it/page-sitemap.xml",
+          "https://alfarma14snc.it/",
+          "https://alfarma14snc.it/search?q=xemose+olio+detergente+1l",
+          "https://alfarma14snc.it/catalogsearch/result/?q=xemose+olio+detergente+1l",
+          "https://alfarma14snc.it/ricerca?q=xemose+olio+detergente+1l",
+          "https://alfarma14snc.it/search?search=xemose+olio+detergente+1l",
+          "https://alfarma14snc.it/index.php?route=product/search&search=xemose+olio+detergente+1l",
+          "https://alfarma14snc.it/ricerca?controller=search&s=xemose+olio+detergente+1l"
+        ]
+      },
+      "products_found": []
     },
     {
       "id": "farmaciamigali",
@@ -3168,11 +3460,14 @@
       ],
       "structured_data": null,
       "tos": null,
-      "last_verified": "2026-11-23T18:50:59Z",
-      "scraper_status": "NO_SCRAPER",
+      "last_verified": "2026-11-30T19:48:37Z",
+      "scraper_status": "PROBE_NONE",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "tetto di 25 richieste per farmaciamigali.it raggiunto",
+        "tetto di 25 richieste raggiunto: ricerca incompleta"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -3212,7 +3507,163 @@
           "status": "UNDER_REVIEW",
           "reason": "verifica automatica della scoperta"
         }
-      ]
+      ],
+      "jsonld_compatibility": "NONE",
+      "probe": {
+        "at": "2026-11-30T19:48:37Z",
+        "compatibility": "NONE",
+        "reason": "nessuno dei 5 prodotti trovato con dati strutturati affidabili",
+        "requests": 25,
+        "budget": 25,
+        "budget_exhausted": true,
+        "search_url_template": "/?s={q}",
+        "sitemaps_used": [
+          "https://www.farmaciamigali.it/sitemap.xml",
+          "https://www.farmaciamigali.it/sitemap.rss"
+        ],
+        "paths_used": [
+          "/",
+          "/page-sitemap.xml",
+          "/post-sitemap.xml",
+          "/product-sitemap.xml",
+          "/product_cat-sitemap.xml",
+          "/search",
+          "/sitemap.rss",
+          "/sitemap.xml"
+        ],
+        "products_found": [],
+        "products_not_found": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005"
+        ],
+        "examples": [],
+        "errors": [
+          "tetto di 25 richieste per farmaciamigali.it raggiunto",
+          "tetto di 25 richieste raggiunto: ricerca incompleta"
+        ],
+        "offers": [
+          {
+            "product_id": "P001",
+            "status": "ERRORE",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "1000 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "tetto di 25 richieste per farmaciamigali.it raggiunto",
+              "tetto di 25 richieste raggiunto: ricerca incompleta"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P002",
+            "status": "ERRORE",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "400 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "tetto di 25 richieste per farmaciamigali.it raggiunto",
+              "tetto di 25 richieste raggiunto: ricerca incompleta"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P003",
+            "status": "ERRORE",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "100 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "tetto di 25 richieste per farmaciamigali.it raggiunto",
+              "tetto di 25 richieste raggiunto: ricerca incompleta"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P004",
+            "status": "ERRORE",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "100 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "tetto di 25 richieste per farmaciamigali.it raggiunto",
+              "tetto di 25 richieste raggiunto: ricerca incompleta"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P005",
+            "status": "ERRORE",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "50 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "tetto di 25 richieste per farmaciamigali.it raggiunto",
+              "tetto di 25 richieste raggiunto: ricerca incompleta"
+            ],
+            "rejected": []
+          }
+        ],
+        "urls_fetched": [
+          "https://www.farmaciamigali.it/sitemap.xml",
+          "https://www.farmaciamigali.it/sitemap.rss",
+          "https://www.farmaciamigali.it/post-sitemap.xml",
+          "https://www.farmaciamigali.it/page-sitemap.xml",
+          "https://www.farmaciamigali.it/product-sitemap.xml",
+          "https://www.farmaciamigali.it/product_cat-sitemap.xml",
+          "https://farmaciamigali.it/",
+          "https://farmaciamigali.it/search?q=xemose+olio+detergente+1l",
+          "https://farmaciamigali.it/?s=xemose+olio+detergente+1l",
+          "https://farmaciamigali.it/?s=lipikar+baume+ap%2Bm+400",
+          "https://farmaciamigali.it/?s=ceramol+lipocrema+311+100+ml",
+          "https://farmaciamigali.it/?s=ceramol+crema+mani+311",
+          "https://farmaciamigali.it/?s=anthelios+uvmune+fluido+invisibile"
+        ]
+      },
+      "search_url_template": "/?s={q}",
+      "products_found": []
     },
     {
       "id": "farmaciabaltini",
@@ -3233,11 +3684,19 @@
       ],
       "structured_data": null,
       "tos": null,
-      "last_verified": "2026-11-23T18:51:03Z",
-      "scraper_status": "NO_SCRAPER",
+      "last_verified": "2026-11-30T19:48:37Z",
+      "scraper_status": "PROBE_NONE",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "nessun URL candidato da sitemap/ricerca",
+        "tetto di 25 richieste raggiunto: ricerca incompleta",
+        "sitemap: https://farmaciabaltini.it/sitemap.xml: HTTP 500 dopo 3 tentativi: https://farmaciabaltini.it/sitemap.xml",
+        "ricerca /search?q={q}: HTTP 500 dopo 3 tentativi: https://farmaciabaltini.it/search?q=xemose+olio+detergente+1l",
+        "ricerca /catalogsearch/result/?q={q}: HTTP 500 dopo 3 tentativi: https://farmaciabaltini.it/catalogsearch/result/?q=xemose+olio+detergente+1l",
+        "ricerca /ricerca?q={q}: HTTP 500 dopo 3 tentativi: https://farmaciabaltini.it/ricerca?q=xemose+olio+detergente+1l",
+        "tetto di 25 richieste per farmaciabaltini.it raggiunto"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -3275,7 +3734,148 @@
           "status": "UNDER_REVIEW",
           "reason": "verifica automatica della scoperta"
         }
-      ]
+      ],
+      "jsonld_compatibility": "NONE",
+      "probe": {
+        "at": "2026-11-30T19:48:37Z",
+        "compatibility": "NONE",
+        "reason": "nessuno dei 5 prodotti trovato con dati strutturati affidabili",
+        "requests": 30,
+        "budget": 25,
+        "budget_exhausted": true,
+        "search_url_template": null,
+        "sitemaps_used": [
+          "https://farmaciabaltini.it/sitemap.xml"
+        ],
+        "paths_used": [
+          "/"
+        ],
+        "products_found": [],
+        "products_not_found": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005"
+        ],
+        "examples": [],
+        "errors": [
+          "nessun URL candidato da sitemap/ricerca",
+          "tetto di 25 richieste raggiunto: ricerca incompleta",
+          "sitemap: https://farmaciabaltini.it/sitemap.xml: HTTP 500 dopo 3 tentativi: https://farmaciabaltini.it/sitemap.xml",
+          "ricerca /search?q={q}: HTTP 500 dopo 3 tentativi: https://farmaciabaltini.it/search?q=xemose+olio+detergente+1l",
+          "ricerca /catalogsearch/result/?q={q}: HTTP 500 dopo 3 tentativi: https://farmaciabaltini.it/catalogsearch/result/?q=xemose+olio+detergente+1l",
+          "ricerca /ricerca?q={q}: HTTP 500 dopo 3 tentativi: https://farmaciabaltini.it/ricerca?q=xemose+olio+detergente+1l",
+          "tetto di 25 richieste per farmaciabaltini.it raggiunto"
+        ],
+        "offers": [
+          {
+            "product_id": "P001",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "1000 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca",
+              "tetto di 25 richieste raggiunto: ricerca incompleta"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P002",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "400 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca",
+              "tetto di 25 richieste raggiunto: ricerca incompleta"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P003",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "100 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca",
+              "tetto di 25 richieste raggiunto: ricerca incompleta"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P004",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "100 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca",
+              "tetto di 25 richieste raggiunto: ricerca incompleta"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P005",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "50 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca",
+              "tetto di 25 richieste raggiunto: ricerca incompleta"
+            ],
+            "rejected": []
+          }
+        ],
+        "urls_fetched": [
+          "https://farmaciabaltini.it/",
+          "https://farmaciabaltini.it/?s=xemose+olio+detergente+1l"
+        ]
+      },
+      "products_found": []
     },
     {
       "id": "farmaciabenincasa",
@@ -3406,11 +4006,13 @@
       ],
       "structured_data": null,
       "tos": null,
-      "last_verified": "2026-11-23T18:51:06Z",
-      "scraper_status": "NO_SCRAPER",
+      "last_verified": "2026-11-30T19:48:37Z",
+      "scraper_status": "PROBE_NONE",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "nessun URL candidato da sitemap/ricerca"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -3448,7 +4050,151 @@
           "status": "UNDER_REVIEW",
           "reason": "verifica automatica della scoperta"
         }
-      ]
+      ],
+      "jsonld_compatibility": "NONE",
+      "probe": {
+        "at": "2026-11-30T19:48:37Z",
+        "compatibility": "NONE",
+        "reason": "nessuno dei 5 prodotti trovato con dati strutturati affidabili",
+        "requests": 11,
+        "budget": 25,
+        "budget_exhausted": false,
+        "search_url_template": null,
+        "sitemaps_used": [
+          "https://laboratorifarmaciacamboa.it/sitemap.xml"
+        ],
+        "paths_used": [
+          "/",
+          "/catalogsearch/result/",
+          "/index.php",
+          "/ricerca",
+          "/search",
+          "/sitemap.xml",
+          "/sitemap_products_1.xml"
+        ],
+        "products_found": [],
+        "products_not_found": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005"
+        ],
+        "examples": [],
+        "errors": [
+          "nessun URL candidato da sitemap/ricerca"
+        ],
+        "offers": [
+          {
+            "product_id": "P001",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "1000 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P002",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "400 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P003",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "100 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P004",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "100 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          },
+          {
+            "product_id": "P005",
+            "status": "NON TROVATO",
+            "url": null,
+            "title": null,
+            "price": null,
+            "availability": "SCONOSCIUTA",
+            "match_level": null,
+            "match_reasons": [],
+            "variant": null,
+            "shipping_jsonld": null,
+            "price_method": null,
+            "format": "50 ml",
+            "scraped_at": "2026-11-30T19:48:37Z",
+            "notes": [
+              "nessun URL candidato da sitemap/ricerca"
+            ],
+            "rejected": []
+          }
+        ],
+        "urls_fetched": [
+          "https://laboratorifarmaciacamboa.it/sitemap.xml",
+          "https://laboratorifarmaciacamboa.it/sitemap_products_1.xml?from=9914819084635&to=10880315130203",
+          "https://laboratorifarmaciacamboa.it/",
+          "https://laboratorifarmaciacamboa.it/search?q=xemose+olio+detergente+1l",
+          "https://laboratorifarmaciacamboa.it/?s=xemose+olio+detergente+1l",
+          "https://laboratorifarmaciacamboa.it/catalogsearch/result/?q=xemose+olio+detergente+1l",
+          "https://laboratorifarmaciacamboa.it/ricerca?q=xemose+olio+detergente+1l",
+          "https://laboratorifarmaciacamboa.it/search?search=xemose+olio+detergente+1l",
+          "https://laboratorifarmaciacamboa.it/index.php?route=product/search&search=xemose+olio+detergente+1l",
+          "https://laboratorifarmaciacamboa.it/ricerca?controller=search&s=xemose+olio+detergente+1l"
+        ]
+      },
+      "products_found": []
     },
     {
       "id": "essentialfarma",
@@ -3795,7 +4541,7 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "BLOCKED",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
@@ -3804,11 +4550,13 @@
       "sitemaps": [],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:51Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "homepage vietata da robots.txt"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -3816,7 +4564,28 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Orta Nova"
+      "city": "Orta Nova",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:51Z",
+        "reachable": false,
+        "errors": [
+          "homepage vietata da robots.txt"
+        ],
+        "robots": {
+          "status": null,
+          "mode": "disallow_all",
+          "note": "robots.txt irraggiungibile: per prudenza nessun accesso",
+          "sitemaps": []
+        },
+        "verdict": "BLOCKED"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:51Z",
+          "status": "BLOCKED",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "farmaciamurgo",
@@ -3826,7 +4595,7 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "BLOCKED",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
@@ -3835,11 +4604,13 @@
       "sitemaps": [],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:51Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "homepage vietata da robots.txt"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -3847,7 +4618,28 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Manfredonia"
+      "city": "Manfredonia",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:51Z",
+        "reachable": false,
+        "errors": [
+          "homepage vietata da robots.txt"
+        ],
+        "robots": {
+          "status": null,
+          "mode": "disallow_all",
+          "note": "robots.txt irraggiungibile: per prudenza nessun accesso",
+          "sitemaps": []
+        },
+        "verdict": "BLOCKED"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:51Z",
+          "status": "BLOCKED",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "farmaciacentro",
@@ -3857,16 +4649,18 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "UNDER_REVIEW",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
-      "platform": null,
+      "platform": "sconosciuta",
       "robots": null,
-      "sitemaps": [],
+      "sitemaps": [
+        "https://farmaciacentro.it/sitemap.xml"
+      ],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:51Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
@@ -3878,7 +4672,35 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Conversano"
+      "city": "Conversano",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:51Z",
+        "reachable": true,
+        "errors": [],
+        "robots": {
+          "status": 200,
+          "mode": "rules",
+          "note": "",
+          "sitemaps": []
+        },
+        "final_url": "https://farmaciacentro.it/",
+        "platform": "sconosciuta",
+        "json_ld_on_home": false,
+        "title": "Homepage | SEA S.R.L. - FARMACIA CENTRO",
+        "sitemaps": [
+          "https://farmaciacentro.it/sitemap.xml"
+        ],
+        "sitemap_errors": [],
+        "product_candidates": {},
+        "verdict": "UNDER_REVIEW"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:51Z",
+          "status": "UNDER_REVIEW",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "farmaciaciccarone",
@@ -3888,16 +4710,18 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "UNDER_REVIEW",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
-      "platform": null,
+      "platform": "sconosciuta",
       "robots": null,
-      "sitemaps": [],
+      "sitemaps": [
+        "https://farmaciaciccarone.it/wp-sitemap.xml"
+      ],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:51Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
@@ -3909,7 +4733,37 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Taranto"
+      "city": "Taranto",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:51Z",
+        "reachable": true,
+        "errors": [],
+        "robots": {
+          "status": 200,
+          "mode": "rules",
+          "note": "",
+          "sitemaps": [
+            "https://farmaciaciccarone.it/wp-sitemap.xml"
+          ]
+        },
+        "final_url": "https://farmaciaciccarone.it/",
+        "platform": "sconosciuta",
+        "json_ld_on_home": false,
+        "title": "Farmacia Ciccarone – La tua salute al primo posto",
+        "sitemaps": [
+          "https://farmaciaciccarone.it/wp-sitemap.xml"
+        ],
+        "sitemap_errors": [],
+        "product_candidates": {},
+        "verdict": "UNDER_REVIEW"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:51Z",
+          "status": "UNDER_REVIEW",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "farmateca",
@@ -3919,16 +4773,18 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "UNDER_REVIEW",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
-      "platform": null,
+      "platform": "sconosciuta",
       "robots": null,
-      "sitemaps": [],
+      "sitemaps": [
+        "https://farmateca.it/sitemap.xml"
+      ],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:51Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
@@ -3940,7 +4796,35 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Castellaneta"
+      "city": "Castellaneta",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:51Z",
+        "reachable": true,
+        "errors": [],
+        "robots": {
+          "status": 200,
+          "mode": "rules",
+          "note": "",
+          "sitemaps": []
+        },
+        "final_url": "https://farmateca.it/",
+        "platform": "sconosciuta",
+        "json_ld_on_home": false,
+        "title": "farmateca.it — Dominio disponibile",
+        "sitemaps": [
+          "https://farmateca.it/sitemap.xml"
+        ],
+        "sitemap_errors": [],
+        "product_candidates": {},
+        "verdict": "UNDER_REVIEW"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:51Z",
+          "status": "UNDER_REVIEW",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "colfarma",
@@ -3950,7 +4834,7 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "BLOCKED",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
@@ -3959,11 +4843,13 @@
       "sitemaps": [],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:51Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "homepage vietata da robots.txt"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -3971,7 +4857,28 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Latiano"
+      "city": "Latiano",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:51Z",
+        "reachable": false,
+        "errors": [
+          "homepage vietata da robots.txt"
+        ],
+        "robots": {
+          "status": null,
+          "mode": "disallow_all",
+          "note": "robots.txt irraggiungibile: per prudenza nessun accesso",
+          "sitemaps": []
+        },
+        "verdict": "BLOCKED"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:51Z",
+          "status": "BLOCKED",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "farmacoshop",
@@ -3981,7 +4888,7 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "BLOCKED",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
@@ -3990,11 +4897,13 @@
       "sitemaps": [],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:51Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "homepage vietata da robots.txt"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -4002,7 +4911,28 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Bari"
+      "city": "Bari",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:51Z",
+        "reachable": false,
+        "errors": [
+          "homepage vietata da robots.txt"
+        ],
+        "robots": {
+          "status": null,
+          "mode": "disallow_all",
+          "note": "robots.txt irraggiungibile: per prudenza nessun accesso",
+          "sitemaps": []
+        },
+        "verdict": "BLOCKED"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:51Z",
+          "status": "BLOCKED",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "farmapiu",
@@ -4012,7 +4942,7 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "INACTIVE",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
@@ -4021,11 +4951,13 @@
       "sitemaps": [],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:51Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "HTTP 500 dopo 3 tentativi: https://farmapiu.com/"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -4033,7 +4965,28 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Lizzano"
+      "city": "Lizzano",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:51Z",
+        "reachable": false,
+        "errors": [
+          "HTTP 500 dopo 3 tentativi: https://farmapiu.com/"
+        ],
+        "robots": {
+          "status": 200,
+          "mode": "rules",
+          "note": "",
+          "sitemaps": []
+        },
+        "verdict": "INACTIVE"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:51Z",
+          "status": "INACTIVE",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "anticafarmaciadaddetta",
@@ -4043,7 +4996,7 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "BLOCKED",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
@@ -4052,11 +5005,13 @@
       "sitemaps": [],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:55Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "homepage vietata da robots.txt"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -4064,7 +5019,28 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Sannicandro G.co"
+      "city": "Sannicandro G.co",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:55Z",
+        "reachable": false,
+        "errors": [
+          "homepage vietata da robots.txt"
+        ],
+        "robots": {
+          "status": null,
+          "mode": "disallow_all",
+          "note": "robots.txt irraggiungibile: per prudenza nessun accesso",
+          "sitemaps": []
+        },
+        "verdict": "BLOCKED"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:55Z",
+          "status": "BLOCKED",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "plusfarma",
@@ -4074,7 +5050,7 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "INACTIVE",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
@@ -4083,11 +5059,13 @@
       "sitemaps": [],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:55Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "Rete non raggiungibile dopo 3 tentativi: https://plusfarma.it/ (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -4095,7 +5073,28 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Altamura"
+      "city": "Altamura",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:55Z",
+        "reachable": false,
+        "errors": [
+          "Rete non raggiungibile dopo 3 tentativi: https://plusfarma.it/ (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+        ],
+        "robots": {
+          "status": 200,
+          "mode": "rules",
+          "note": "",
+          "sitemaps": []
+        },
+        "verdict": "INACTIVE"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:55Z",
+          "status": "INACTIVE",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "farmafit",
@@ -4105,16 +5104,18 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "UNDER_REVIEW",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
-      "platform": null,
+      "platform": "sconosciuta",
       "robots": null,
-      "sitemaps": [],
+      "sitemaps": [
+        "https://farmafit.it/sitemap.xml"
+      ],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:55Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
@@ -4126,7 +5127,35 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Bisceglie"
+      "city": "Bisceglie",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:55Z",
+        "reachable": true,
+        "errors": [],
+        "robots": {
+          "status": 404,
+          "mode": "allow_all",
+          "note": "robots.txt HTTP 404: nessuna regola (RFC 9309)",
+          "sitemaps": []
+        },
+        "final_url": "https://farmafit.it/",
+        "platform": "sconosciuta",
+        "json_ld_on_home": false,
+        "title": null,
+        "sitemaps": [
+          "https://farmafit.it/sitemap.xml"
+        ],
+        "sitemap_errors": [],
+        "product_candidates": {},
+        "verdict": "UNDER_REVIEW"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:55Z",
+          "status": "UNDER_REVIEW",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "farmaden",
@@ -4136,7 +5165,7 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "BLOCKED",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
@@ -4145,11 +5174,13 @@
       "sitemaps": [],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:58Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "homepage vietata da robots.txt"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -4157,7 +5188,28 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Torremaggiore"
+      "city": "Torremaggiore",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:58Z",
+        "reachable": false,
+        "errors": [
+          "homepage vietata da robots.txt"
+        ],
+        "robots": {
+          "status": null,
+          "mode": "disallow_all",
+          "note": "robots.txt irraggiungibile: per prudenza nessun accesso",
+          "sitemaps": []
+        },
+        "verdict": "BLOCKED"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:58Z",
+          "status": "BLOCKED",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "farmaciadepalma",
@@ -4167,7 +5219,7 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "BLOCKED",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
@@ -4176,11 +5228,13 @@
       "sitemaps": [],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:58Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "homepage vietata da robots.txt"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -4188,7 +5242,28 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Corigliano d'Otranto"
+      "city": "Corigliano d'Otranto",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:58Z",
+        "reachable": false,
+        "errors": [
+          "homepage vietata da robots.txt"
+        ],
+        "robots": {
+          "status": null,
+          "mode": "disallow_all",
+          "note": "robots.txt irraggiungibile: per prudenza nessun accesso",
+          "sitemaps": []
+        },
+        "verdict": "BLOCKED"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:58Z",
+          "status": "BLOCKED",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "farmaciadevito",
@@ -4198,16 +5273,18 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "UNDER_REVIEW",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
-      "platform": null,
+      "platform": "sconosciuta",
       "robots": null,
-      "sitemaps": [],
+      "sitemaps": [
+        "https://farmaciadevito.it/sitemap.xml"
+      ],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:59Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
@@ -4219,7 +5296,35 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "S. Vito dei Normanni"
+      "city": "S. Vito dei Normanni",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:59Z",
+        "reachable": true,
+        "errors": [],
+        "robots": {
+          "status": 200,
+          "mode": "rules",
+          "note": "",
+          "sitemaps": []
+        },
+        "final_url": "https://farmaciadevito.it/",
+        "platform": "sconosciuta",
+        "json_ld_on_home": false,
+        "title": "Farmacia De Vito – San Vito dei Normanni (BR) | FARMACIA DE VITO S.A.S.",
+        "sitemaps": [
+          "https://farmaciadevito.it/sitemap.xml"
+        ],
+        "sitemap_errors": [],
+        "product_candidates": {},
+        "verdict": "UNDER_REVIEW"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:59Z",
+          "status": "UNDER_REVIEW",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "farmaspar",
@@ -4229,7 +5334,7 @@
       "country": "IT",
       "ships_to_italy": null,
       "ships_to_italy_source": null,
-      "status": "DISCOVERED",
+      "status": "BLOCKED",
       "source": "open data Regione Puglia (dati.puglia.it)",
       "discovered_at": "2026-11-18T08:38:04Z",
       "collection_method": null,
@@ -4238,11 +5343,13 @@
       "sitemaps": [],
       "structured_data": null,
       "tos": null,
-      "last_verified": null,
+      "last_verified": "2026-11-30T19:48:59Z",
       "scraper_status": "NO_SCRAPER",
       "products_candidate_from_sitemap": [],
       "products_verified_on_page": [],
-      "errors": [],
+      "errors": [
+        "homepage vietata da robots.txt"
+      ],
       "otc_online_authorization": {
         "listed_in": "elenco regionale Puglia dei soggetti autorizzati alla vendita online di medicinali OTC/SOP",
         "dataset": "farmacie-autorizzate-alla-vendita-online-di-medicinali-sop-otc-per-uso-umano",
@@ -4250,7 +5357,28 @@
         "warning": "Autorizzazione alla vendita online di MEDICINALI: non implica la vendita di dermocosmetici."
       },
       "notes": "Scoperto automaticamente: da verificare. Non viene mai attivato in automatico.",
-      "city": "Barletta"
+      "city": "Barletta",
+      "audit": {
+        "checked_at": "2026-11-30T19:48:59Z",
+        "reachable": false,
+        "errors": [
+          "homepage vietata da robots.txt"
+        ],
+        "robots": {
+          "status": null,
+          "mode": "disallow_all",
+          "note": "robots.txt irraggiungibile: per prudenza nessun accesso",
+          "sitemaps": []
+        },
+        "verdict": "BLOCKED"
+      },
+      "status_history": [
+        {
+          "at": "2026-11-30T19:48:59Z",
+          "status": "BLOCKED",
+          "reason": "verifica automatica della scoperta"
+        }
+      ]
     },
     {
       "id": "farmaindue",
@@ -7292,7 +8420,7 @@
     }
   },
   "last_discovery": {
-    "at": "2026-11-23T18:50:40Z",
+    "at": "2026-11-30T19:48:37Z",
     "sources": {
       "seed_domains": {
         "status": "OK",
@@ -7317,88 +8445,79 @@
     "added": [],
     "verified": [
       {
-        "domain": "tuttofarma.it",
-        "status": "UNDER_REVIEW",
-        "candidates": [
-          "P001",
-          "P003",
-          "P004",
-          "P005"
-        ]
-      },
-      {
-        "domain": "docpeter.it",
-        "status": "UNDER_REVIEW",
-        "candidates": []
-      },
-      {
-        "domain": "drmax.it",
+        "domain": "farmaciadesanctis.com",
         "status": "BLOCKED",
         "candidates": []
       },
       {
-        "domain": "benufarmacia.it",
+        "domain": "farmaciamurgo.it",
         "status": "BLOCKED",
         "candidates": []
       },
       {
-        "domain": "farmaciamusto.it",
+        "domain": "farmaciacentro.it",
         "status": "UNDER_REVIEW",
         "candidates": []
       },
       {
-        "domain": "farmaciaalaibac.it",
+        "domain": "farmaciaciccarone.it",
+        "status": "UNDER_REVIEW",
+        "candidates": []
+      },
+      {
+        "domain": "farmateca.it",
+        "status": "UNDER_REVIEW",
+        "candidates": []
+      },
+      {
+        "domain": "colfarma.it",
         "status": "BLOCKED",
         "candidates": []
       },
       {
-        "domain": "alfarma14snc.it",
-        "status": "UNDER_REVIEW",
+        "domain": "farmacoshop.it",
+        "status": "BLOCKED",
         "candidates": []
       },
       {
-        "domain": "farmaciamigali.it",
-        "status": "UNDER_REVIEW",
-        "candidates": []
-      },
-      {
-        "domain": "farmaciabaltini.it",
-        "status": "UNDER_REVIEW",
-        "candidates": []
-      },
-      {
-        "domain": "farmaciabenincasa.it",
+        "domain": "farmapiu.com",
         "status": "INACTIVE",
         "candidates": []
       },
       {
-        "domain": "ubifarma.it",
+        "domain": "anticafarmaciadaddetta.it",
         "status": "BLOCKED",
         "candidates": []
       },
       {
-        "domain": "laboratorifarmaciacamboa.it",
+        "domain": "plusfarma.it",
+        "status": "INACTIVE",
+        "candidates": []
+      },
+      {
+        "domain": "farmafit.it",
         "status": "UNDER_REVIEW",
         "candidates": []
       },
       {
-        "domain": "essentialfarma.com",
+        "domain": "farmaden.it",
         "status": "BLOCKED",
         "candidates": []
       },
       {
-        "domain": "farmaciacasteldelmonte.it",
+        "domain": "farmaciadepalma.it",
         "status": "BLOCKED",
         "candidates": []
       },
       {
-        "domain": "farmaporter.it",
+        "domain": "farmaciadevito.it",
         "status": "UNDER_REVIEW",
-        "candidates": [
-          "P002",
-          "P004",
-          "P005"
-        ]
+        "candidates": []
+      },
+      {
+        "domain": "farmaspar.it",
+        "status": "BLOCKED",
+        "candidates": []
       }
     ],
     "rechecked_blocked": [
@@ -7433,52 +8552,72 @@
       {
         "domain": "farmaciacasteldelmonte.it",
         "result": "ancora bloccato (robots.txt irraggiungibile: per prudenza nessun accesso)"
+      },
+      {
+        "domain": "farmaciadesanctis.com",
+        "result": "ancora bloccato (robots.txt irraggiungibile: per prudenza nessun accesso)"
+      },
+      {
+        "domain": "farmaciamurgo.it",
+        "result": "ancora bloccato (robots.txt irraggiungibile: per prudenza nessun accesso)"
+      },
+      {
+        "domain": "colfarma.it",
+        "result": "ancora bloccato (robots.txt irraggiungibile: per prudenza nessun accesso)"
+      },
+      {
+        "domain": "farmacoshop.it",
+        "result": "ancora bloccato (robots.txt irraggiungibile: per prudenza nessun accesso)"
+      },
+      {
+        "domain": "anticafarmaciadaddetta.it",
+        "result": "ancora bloccato (robots.txt irraggiungibile: per prudenza nessun accesso)"
+      },
+      {
+        "domain": "farmaden.it",
+        "result": "ancora bloccato (robots.txt irraggiungibile: per prudenza nessun accesso)"
+      },
+      {
+        "domain": "farmaciadepalma.it",
+        "result": "ancora bloccato (robots.txt irraggiungibile: per prudenza nessun accesso)"
+      },
+      {
+        "domain": "farmaspar.it",
+        "result": "ancora bloccato (robots.txt irraggiungibile: per prudenza nessun accesso)"
       }
     ],
     "probed": [
       {
-        "domain": "tuttofarma.it",
-        "compatibility": "FULL",
-        "products_found": [
-          "P001",
-          "P004"
-        ],
-        "requests": 25
-      },
-      {
-        "domain": "farmaporter.it",
+        "domain": "farmaciamusto.it",
         "compatibility": "NONE",
         "products_found": [],
-        "requests": 16
+        "requests": 19
       },
       {
-        "domain": "farmae.it",
-        "compatibility": "FULL",
-        "products_found": [
-          "P001"
-        ],
-        "requests": 24
+        "domain": "alfarma14snc.it",
+        "compatibility": "NONE",
+        "products_found": [],
+        "requests": 18
       },
       {
-        "domain": "amicafarmacia.com",
-        "compatibility": "FULL",
-        "products_found": [
-          "P001"
-        ],
+        "domain": "farmaciamigali.it",
+        "compatibility": "NONE",
+        "products_found": [],
         "requests": 25
       },
       {
-        "domain": "docpeter.it",
-        "compatibility": "FULL",
-        "products_found": [
-          "P001",
-          "P003",
-          "P004",
-          "P005"
-        ],
-        "requests": 25
+        "domain": "farmaciabaltini.it",
+        "compatibility": "NONE",
+        "products_found": [],
+        "requests": 30
+      },
+      {
+        "domain": "laboratorifarmaciacamboa.it",
+        "compatibility": "NONE",
+        "products_found": [],
+        "requests": 11
       }
     ]
   },
-  "updated_by_run": "run-20261129T155535Z"
+  "updated_by_run": "run-20261130T195245Z"
 }
