@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-11-25T17:45:31Z",
+  "fetched_at": "2026-12-03T08:26:48Z",
   "location_key": "{\"city\": \"Milano\", \"lat\": null, \"lon\": null, \"postcode\": null}",
   "location": {
     "label": "Milano",
@@ -1445,9 +1445,9 @@
     {
       "id": "osm:node/2168878476",
       "name": "Farmacia CoFa Vercelli",
-      "address": "Corso Vercelli 5, 20144, Milano",
-      "lat": 45.4661264,
-      "lon": 9.1638637,
+      "address": "Corso Vercelli 5n02, 20144, Milano",
+      "lat": 45.4661335,
+      "lon": 9.163924,
       "website": "https://www.cofa.it/le-nostre-farmacie/farmacia-vercelli",
       "opening_hours": "Mo-Fr 08:30-19:30; Sa 09:00-19:00; Su off",
       "kind": "farmacia",
