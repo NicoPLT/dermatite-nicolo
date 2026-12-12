@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-03T08:26:48Z",
+  "fetched_at": "2026-12-12T22:50:30Z",
   "location_key": "{\"city\": \"Milano\", \"lat\": null, \"lon\": null, \"postcode\": null}",
   "location": {
     "label": "Milano",
@@ -472,7 +472,7 @@
     },
     {
       "id": "osm:node/428786111",
-      "name": "Mattalia",
+      "name": "Farmacia Mattalia",
       "address": "Via Giorgio Washington 98, 20146, Milano",
       "lat": 45.4561416,
       "lon": 9.1543799,
@@ -1829,7 +1829,7 @@
     {
       "id": "osm:node/3037836851",
       "name": "Farmacia Corso Vercelli",
-      "address": "Via Francesco Cherubini 2, 20145, Milano",
+      "address": "Corso Vercelli 36n01, 20145, Milano",
       "lat": 45.4666558,
       "lon": 9.1598508,
       "website": "https://www.farmaciacorsovercelli.com/",
@@ -2130,8 +2130,8 @@
       "id": "osm:node/4715316789",
       "name": "Farmacia Procaccini",
       "address": "Via Paolo Lomazzo 44, 20154, Milano",
-      "lat": 45.4837929,
-      "lon": 9.1705518,
+      "lat": 45.4837946,
+      "lon": 9.1706045,
       "website": "http://www.farmaciaprocaccini.it/",
       "opening_hours": "Mo 15:30-19:30; Tu-Sa 08:30-12:30,15:30-19:30",
       "kind": "farmacia",
