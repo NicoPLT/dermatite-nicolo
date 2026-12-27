@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T13:52:44Z",
-  "generated_at_rome": "26/12/2026 14:53",
+  "generated_at": "2026-12-27T14:06:04Z",
+  "generated_at_rome": "27/12/2026 15:11",
   "status": "OK",
   "scope": {
     "type": "completa",
@@ -15,11 +15,11 @@
     ],
     "pharmacies_carried": [],
     "carried_from": null,
-    "last_full_run_at": "2026-12-26T13:52:44Z"
+    "last_full_run_at": "2026-12-27T14:06:04Z"
   },
   "disclaimer": "Miglior prezzo trovato tra le farmacie monitorate",
   "run": {
-    "duration_s": 40.1,
+    "duration_s": 330.6,
     "pharmacies_attempted": 6,
     "pharmacies_with_offers": 6,
     "dry_run": false,
@@ -140,7 +140,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "json_ld+meta+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -185,7 +185,7 @@
         "css": "NON DISPONIBILE"
       },
       "availability_method": "fonti in disaccordo: meta=DISPONIBILE, css=NON DISPONIBILE",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": false,
       "notes": [
         "disponibilità: fonti in disaccordo (fonti in disaccordo: meta=DISPONIBILE, css=NON DISPONIBILE)",
@@ -235,7 +235,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "json_ld+meta+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -285,7 +285,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "json_ld+meta+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -335,7 +335,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "json_ld+meta+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -384,7 +384,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "json_ld+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -433,7 +433,7 @@
         "css": "NON DISPONIBILE"
       },
       "availability_method": "json_ld+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [
@@ -496,7 +496,7 @@
         "css": "NON DISPONIBILE"
       },
       "availability_method": "json_ld+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -542,7 +542,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "json_ld+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -591,7 +591,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "json_ld+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -640,7 +640,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "json_ld+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -689,7 +689,7 @@
         "css": "NON DISPONIBILE"
       },
       "availability_method": "json_ld+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -705,7 +705,7 @@
       "product_id": "P003",
       "pharmacy_id": "farmaciairisdiana",
       "status": "OK",
-      "price": 16.42,
+      "price": 17.54,
       "currency": "EUR",
       "availability": "DISPONIBILE",
       "url": "https://farmaciairisdiana.it/prodotti-per-la-cute/35081-ceramol-lipocrema-311-100-ml-8029408107014.html",
@@ -724,9 +724,9 @@
         ]
       },
       "price_sources": {
-        "json_ld": 16.42,
-        "meta": 16.42,
-        "css": 16.42
+        "json_ld": 17.54,
+        "meta": 17.54,
+        "css": 17.54
       },
       "price_method": "json_ld+meta+css",
       "price_conflict": false,
@@ -735,7 +735,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "json_ld+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -784,7 +784,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "json_ld+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -833,7 +833,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "json_ld+css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -879,7 +879,7 @@
         "json_ld": "DISPONIBILE"
       },
       "availability_method": "json_ld",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -925,7 +925,7 @@
         "json_ld": "NON DISPONIBILE"
       },
       "availability_method": "json_ld",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [
@@ -977,7 +977,7 @@
         "json_ld": "DISPONIBILE"
       },
       "availability_method": "json_ld",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -1023,7 +1023,7 @@
         "json_ld": "DISPONIBILE"
       },
       "availability_method": "json_ld",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -1069,7 +1069,7 @@
         "json_ld": "DISPONIBILE"
       },
       "availability_method": "json_ld",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -1113,7 +1113,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -1146,7 +1146,7 @@
       "price_conflict": false,
       "availability_sources": {},
       "availability_method": null,
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": false,
       "notes": [
         "nessun URL candidato da sitemap/ricerca"
@@ -1178,7 +1178,7 @@
       "price_conflict": false,
       "availability_sources": {},
       "availability_method": null,
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": false,
       "notes": [
         "nessun URL candidato da sitemap/ricerca"
@@ -1210,7 +1210,7 @@
       "price_conflict": false,
       "availability_sources": {},
       "availability_method": null,
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": false,
       "notes": [
         "nessun URL candidato da sitemap/ricerca"
@@ -1253,7 +1253,7 @@
         "css": "DISPONIBILE"
       },
       "availability_method": "css",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -1299,7 +1299,7 @@
         "json_ld": "DISPONIBILE"
       },
       "availability_method": "json_ld",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -1339,7 +1339,7 @@
       "price_conflict": false,
       "availability_sources": {},
       "availability_method": "nessuna fonte",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": false,
       "notes": [
         "nessun prezzo esposto in pagina"
@@ -1384,7 +1384,7 @@
         "json_ld": "DISPONIBILE"
       },
       "availability_method": "json_ld",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -1430,7 +1430,7 @@
         "json_ld": "DISPONIBILE"
       },
       "availability_method": "json_ld",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -1474,7 +1474,7 @@
         "json_ld": "DISPONIBILE"
       },
       "availability_method": "json_ld",
-      "scraped_at": "2026-12-26T13:52:44Z",
+      "scraped_at": "2026-12-27T14:06:04Z",
       "verified": true,
       "notes": [],
       "rejected_candidates": [],
@@ -2097,7 +2097,7 @@
       "match_level": "ID",
       "single_item_shipping": 4.99,
       "single_item_total": 17.3,
-      "scraped_at": "2026-12-26T13:52:44Z"
+      "scraped_at": "2026-12-27T14:06:04Z"
     },
     "P002": null,
     "P003": {
@@ -2109,7 +2109,7 @@
       "match_level": "ID",
       "single_item_shipping": 5.99,
       "single_item_total": 21.54,
-      "scraped_at": "2026-12-26T13:52:44Z"
+      "scraped_at": "2026-12-27T14:06:04Z"
     },
     "P004": {
       "pharmacy_id": "farmastrike",
@@ -2120,7 +2120,7 @@
       "match_level": "ID",
       "single_item_shipping": 5.99,
       "single_item_total": 16.58,
-      "scraped_at": "2026-12-26T13:52:44Z"
+      "scraped_at": "2026-12-27T14:06:04Z"
     },
     "P005": {
       "pharmacy_id": "farmastrike",
@@ -2131,7 +2131,7 @@
       "match_level": "ID",
       "single_item_shipping": 5.99,
       "single_item_total": 21.64,
-      "scraped_at": "2026-12-26T13:52:44Z"
+      "scraped_at": "2026-12-27T14:06:04Z"
     }
   },
   "shipping": {
@@ -2340,8 +2340,8 @@
       "scraper_status": "OK",
       "platform": "PrestaShop",
       "collection_method": "sitemap+pagina_prodotto",
-      "last_run": "2026-12-26T13:52:44Z",
-      "last_success": "2026-12-26T13:52:44Z",
+      "last_run": "2026-12-27T14:06:04Z",
+      "last_success": "2026-12-27T14:06:04Z",
       "products_found": [
         "P001",
         "P002",
@@ -2359,9 +2359,9 @@
       "notes": "P005 (fluido invisibile senza profumo) non presente in sitemap: solo varianti colorata/edizione limitata/oil control.",
       "last_verified": "2026-11-18T07:55:00Z",
       "run": {
-        "duration_s": 18.7,
+        "duration_s": 31.7,
         "fatal": null,
-        "requests": 6
+        "requests": 9
       }
     },
     "redcare": {
@@ -2372,8 +2372,8 @@
       "scraper_status": "OK",
       "platform": "custom (istio-envoy)",
       "collection_method": "sitemap+pagina_prodotto",
-      "last_run": "2026-12-26T13:52:44Z",
-      "last_success": "2026-12-26T13:52:44Z",
+      "last_run": "2026-12-27T14:06:04Z",
+      "last_success": "2026-12-27T14:06:04Z",
       "products_found": [
         "P001",
         "P002",
@@ -2391,9 +2391,9 @@
       "notes": "Sitemap molto grande (78 file prodotto): scansione sitemap solo settimanale. La pagina IT981401019 è Lipikar AP+M 200 ml (non 400). P002 400 ml = IT979265434.",
       "last_verified": "2026-11-18T07:55:00Z",
       "run": {
-        "duration_s": 18.8,
+        "duration_s": 330.6,
         "fatal": null,
-        "requests": 6
+        "requests": 87
       }
     },
     "efarma": {
@@ -2440,8 +2440,8 @@
       "scraper_status": "OK",
       "platform": "OpenCart",
       "collection_method": "ricerca_interna+sitemap+pagina_prodotto",
-      "last_run": "2026-12-26T13:52:44Z",
-      "last_success": "2026-12-26T13:52:44Z",
+      "last_run": "2026-12-27T14:06:04Z",
+      "last_success": "2026-12-27T14:06:04Z",
       "products_found": [
         "P001",
         "P002",
@@ -2460,9 +2460,9 @@
       "notes": "Catalogo con slug identici a meafarma.it. Due URL candidati per Lipocrema 50 ml: da disambiguare con il Minsan.",
       "last_verified": "2026-11-18T07:55:00Z",
       "run": {
-        "duration_s": 22.4,
+        "duration_s": 37.4,
         "fatal": null,
-        "requests": 7
+        "requests": 11
       }
     },
     "farmafides": {
@@ -2557,8 +2557,8 @@
       "scraper_status": "OK",
       "platform": "PrestaShop",
       "collection_method": "sitemap+pagina_prodotto",
-      "last_run": "2026-12-26T13:52:44Z",
-      "last_success": "2026-12-26T13:52:44Z",
+      "last_run": "2026-12-27T14:06:04Z",
+      "last_success": "2026-12-27T14:06:04Z",
       "products_found": [
         "P001",
         "P002",
@@ -2577,9 +2577,9 @@
       "notes": "Nessun JSON-LD Product: prezzo da meta product:price:amount + HTML. EAN presente nell'URL prodotto.",
       "last_verified": "2026-11-18T07:55:00Z",
       "run": {
-        "duration_s": 18.7,
+        "duration_s": 34.5,
         "fatal": null,
-        "requests": 6
+        "requests": 10
       }
     },
     "farmavillage": {
@@ -2590,8 +2590,8 @@
       "scraper_status": "OK",
       "platform": "OpenCart",
       "collection_method": "ricerca_interna+pagina_prodotto",
-      "last_run": "2026-12-26T13:52:44Z",
-      "last_success": "2026-12-26T13:52:44Z",
+      "last_run": "2026-12-27T14:06:04Z",
+      "last_success": "2026-12-27T14:06:04Z",
       "products_found": [
         "P001",
         "P005"
@@ -2604,9 +2604,9 @@
       "notes": "Solo HTML, nessun dato strutturato. Spedizione gratuita dichiarata in homepage 'a partire da € 79,90' (da verificare). Non vende P002, P003, P004.",
       "last_verified": "2026-11-18T07:55:00Z",
       "run": {
-        "duration_s": 40.0,
+        "duration_s": 65.5,
         "fatal": null,
-        "requests": 9
+        "requests": 12
       }
     },
     "clubfarma": {
@@ -2617,8 +2617,8 @@
       "scraper_status": "OK",
       "platform": "PrestaShop",
       "collection_method": "sitemap+pagina_prodotto",
-      "last_run": "2026-12-26T13:52:44Z",
-      "last_success": "2026-12-26T13:52:44Z",
+      "last_run": "2026-12-27T14:06:04Z",
+      "last_success": "2026-12-27T14:06:04Z",
       "products_found": [
         "P001",
         "P002",
@@ -2637,9 +2637,9 @@
       "notes": "JSON-LD completo con EAN (gtin13) e Minsan (sku): fonte migliore per la verifica degli identificativi.",
       "last_verified": "2026-11-18T07:55:00Z",
       "run": {
-        "duration_s": 24.4,
+        "duration_s": 37.5,
         "fatal": null,
-        "requests": 8
+        "requests": 12
       }
     },
     "topfarmacia": {
@@ -5093,8 +5093,7 @@
     "uncertain_alternatives": [],
     "notes": [
       "Nessun prezzo rilevato in farmacia fisica: i prezzi in negozio non sono pubblicati online, quindi l'acquisto in negozio (modalità C) non è calcolabile. Puoi inserirli in store_prices.json.",
-      "Impossibile comprare tutti e 5 i prodotti: nessuna offerta verificata e disponibile per P002. I carrelli sotto sono PARZIALI.",
-      "1 carrelli incompleti hanno un costo NOTO inferiore al migliore verificato: potrebbero convenire ma mancano dati fondamentali (es. spedizione sconosciuta)."
+      "Impossibile comprare tutti e 5 i prodotti: nessuna offerta verificata e disponibile per P002. I carrelli sotto sono PARZIALI."
     ],
     "best_overall": {
       "total": 63.88,
@@ -5122,7 +5121,7 @@
           "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         },
         {
           "product_id": "P003",
@@ -5134,7 +5133,7 @@
           "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         },
         {
           "product_id": "P004",
@@ -5146,7 +5145,7 @@
           "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         },
         {
           "product_id": "P005",
@@ -5158,7 +5157,7 @@
           "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         }
       ],
       "orders": [
@@ -5209,7 +5208,7 @@
           "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         },
         {
           "product_id": "P003",
@@ -5221,7 +5220,7 @@
           "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         },
         {
           "product_id": "P004",
@@ -5233,7 +5232,7 @@
           "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         },
         {
           "product_id": "P005",
@@ -5245,7 +5244,7 @@
           "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         }
       ],
       "orders": [
@@ -5296,7 +5295,7 @@
           "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         },
         {
           "product_id": "P003",
@@ -5308,7 +5307,7 @@
           "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         },
         {
           "product_id": "P004",
@@ -5320,7 +5319,7 @@
           "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         },
         {
           "product_id": "P005",
@@ -5332,7 +5331,7 @@
           "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         }
       ],
       "orders": [
@@ -5383,7 +5382,7 @@
           "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         },
         {
           "product_id": "P003",
@@ -5395,7 +5394,7 @@
           "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         },
         {
           "product_id": "P004",
@@ -5407,7 +5406,7 @@
           "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         },
         {
           "product_id": "P005",
@@ -5419,7 +5418,7 @@
           "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
           "match_level": "ID",
           "availability": "DISPONIBILE",
-          "scraped_at": "2026-12-26T13:52:44Z"
+          "scraped_at": "2026-12-27T14:06:04Z"
         }
       ],
       "orders": [
@@ -5471,7 +5470,7 @@
             "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P003",
@@ -5483,7 +5482,7 @@
             "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P004",
@@ -5495,7 +5494,7 @@
             "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P005",
@@ -5507,7 +5506,7 @@
             "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           }
         ],
         "orders": [
@@ -5559,7 +5558,7 @@
             "url": "https://www.alpifarma.it/dermatologici-corpo/3282-uriage-xemose-huile-lavante-olio-detergente-lenitivo-1-litro-3661434003370.html",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P003",
@@ -5571,7 +5570,7 @@
             "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P004",
@@ -5583,7 +5582,7 @@
             "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P005",
@@ -5595,7 +5594,7 @@
             "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           }
         ],
         "orders": [
@@ -5661,7 +5660,7 @@
               "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P003",
@@ -5673,7 +5672,7 @@
               "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P004",
@@ -5685,7 +5684,7 @@
               "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P005",
@@ -5697,7 +5696,7 @@
               "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             }
           ],
           "orders": [
@@ -5749,7 +5748,7 @@
               "url": "https://www.alpifarma.it/dermatologici-corpo/3282-uriage-xemose-huile-lavante-olio-detergente-lenitivo-1-litro-3661434003370.html",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P003",
@@ -5761,7 +5760,7 @@
               "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P004",
@@ -5773,7 +5772,7 @@
               "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P005",
@@ -5785,7 +5784,7 @@
               "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             }
           ],
           "orders": [
@@ -5849,7 +5848,7 @@
               "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P003",
@@ -5861,7 +5860,7 @@
               "url": "https://www.redcare.it/cosmetici-igiene/IT980512762/ceramol-lipocrema-311.htm",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P004",
@@ -5873,7 +5872,7 @@
               "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P005",
@@ -5885,7 +5884,7 @@
               "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             }
           ],
           "orders": [
@@ -5951,7 +5950,7 @@
               "url": "https://www.alpifarma.it/dermatologici-corpo/3282-uriage-xemose-huile-lavante-olio-detergente-lenitivo-1-litro-3661434003370.html",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P003",
@@ -5963,7 +5962,7 @@
               "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P004",
@@ -5975,7 +5974,7 @@
               "url": "https://www.alpifarma.it/creme-idratanti/26683-ceramol-crema-mani-100ml-8029408093058.html",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P005",
@@ -5987,7 +5986,7 @@
               "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             }
           ],
           "orders": [
@@ -6050,7 +6049,7 @@
               "url": "https://www.alpifarma.it/dermatologici-corpo/3282-uriage-xemose-huile-lavante-olio-detergente-lenitivo-1-litro-3661434003370.html",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P003",
@@ -6062,7 +6061,7 @@
               "url": "https://www.alpifarma.it/prodotti-dermatologici/33488-ceramol-lipocrema-311-100-ml-8029408107014.html",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P004",
@@ -6074,7 +6073,7 @@
               "url": "https://www.alpifarma.it/creme-idratanti/26683-ceramol-crema-mani-100ml-8029408093058.html",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P005",
@@ -6086,7 +6085,7 @@
               "url": "https://www.alpifarma.it/solari-viso-e-labbra/23677-la-roche-posay-anthelios-spf-50-fluido-senza-profumo-50ml-3337875797597.html",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             }
           ],
           "orders": [
@@ -6141,7 +6140,7 @@
               "url": "https://www.alpifarma.it/dermatologici-corpo/3282-uriage-xemose-huile-lavante-olio-detergente-lenitivo-1-litro-3661434003370.html",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P003",
@@ -6153,7 +6152,7 @@
               "url": "https://www.redcare.it/cosmetici-igiene/IT980512762/ceramol-lipocrema-311.htm",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P004",
@@ -6165,7 +6164,7 @@
               "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P005",
@@ -6177,7 +6176,7 @@
               "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             }
           ],
           "orders": [
@@ -6255,7 +6254,7 @@
               "url": "https://www.redcare.it/cosmetici-igiene/IT927291005/uriage-xemose-olio-lavante-lenitivo-1l.htm",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P003",
@@ -6267,7 +6266,7 @@
               "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P004",
@@ -6279,7 +6278,7 @@
               "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P005",
@@ -6291,7 +6290,7 @@
               "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             }
           ],
           "orders": [
@@ -6357,7 +6356,7 @@
               "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P003",
@@ -6369,7 +6368,7 @@
               "url": "https://www.redcare.it/cosmetici-igiene/IT980512762/ceramol-lipocrema-311.htm",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P004",
@@ -6381,7 +6380,7 @@
               "url": "https://www.redcare.it/cosmetici-igiene/IT977658020/ceramol-311-crema-mani.htm",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P005",
@@ -6393,7 +6392,7 @@
               "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             }
           ],
           "orders": [
@@ -6459,7 +6458,7 @@
               "url": "https://www.alpifarma.it/dermatologici-corpo/3282-uriage-xemose-huile-lavante-olio-detergente-lenitivo-1-litro-3661434003370.html",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P003",
@@ -6471,7 +6470,7 @@
               "url": "https://www.alpifarma.it/prodotti-dermatologici/33488-ceramol-lipocrema-311-100-ml-8029408107014.html",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P004",
@@ -6483,7 +6482,7 @@
               "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P005",
@@ -6495,7 +6494,7 @@
               "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             }
           ],
           "orders": [
@@ -6559,7 +6558,7 @@
               "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P003",
@@ -6571,7 +6570,7 @@
               "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P004",
@@ -6583,7 +6582,7 @@
               "url": "https://www.redcare.it/cosmetici-igiene/IT977658020/ceramol-311-crema-mani.htm",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             },
             {
               "product_id": "P005",
@@ -6595,7 +6594,7 @@
               "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
               "match_level": "ID",
               "availability": "DISPONIBILE",
-              "scraped_at": "2026-12-26T13:52:44Z"
+              "scraped_at": "2026-12-27T14:06:04Z"
             }
           ],
           "orders": [
@@ -6639,7 +6638,7 @@
     "incomplete_alternatives": [
       {
         "total": null,
-        "known_cost": 63.11,
+        "known_cost": 64.23,
         "complete": false,
         "reliability": "incompleta",
         "mode": "E",
@@ -6649,7 +6648,7 @@
           "alpifarma",
           "farmaciairisdiana"
         ],
-        "products_cost": 58.12,
+        "products_cost": 59.24,
         "shipping_cost": 4.99,
         "pickup_cost": 0.0,
         "travel_cost": 0.0,
@@ -6664,7 +6663,7 @@
             "url": "https://www.alpifarma.it/dermatologici-corpo/3282-uriage-xemose-huile-lavante-olio-detergente-lenitivo-1-litro-3661434003370.html",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P003",
@@ -6672,11 +6671,11 @@
             "channel": "domicilio",
             "seller": "farmaciairisdiana",
             "seller_name": "Farmacia Iris Diana",
-            "price": 16.42,
+            "price": 17.54,
             "url": "https://farmaciairisdiana.it/prodotti-per-la-cute/35081-ceramol-lipocrema-311-100-ml-8029408107014.html",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P004",
@@ -6688,7 +6687,7 @@
             "url": "https://farmaciairisdiana.it/Nutrienti-e-lenitivi/34990-ceramol-311-crema-mani-100-ml-8029408093058.html",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P005",
@@ -6700,7 +6699,7 @@
             "url": "https://farmaciairisdiana.it/Solari-Per-Il-Corpo/30014-anthelios-fluido-uvm50-s-prof-3337875797597.html",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           }
         ],
         "orders": [
@@ -6721,218 +6720,10 @@
             "channel": "domicilio",
             "seller": "farmaciairisdiana",
             "seller_name": "Farmacia Iris Diana",
-            "subtotal": 45.81,
+            "subtotal": 46.93,
             "products": [
               "P003",
               "P004",
-              "P005"
-            ],
-            "shipping": null,
-            "free_shipping": false,
-            "shipping_notes": [
-              "costo di spedizione sconosciuto (non è gratis)"
-            ],
-            "shipping_reliability": "sconosciuta"
-          }
-        ],
-        "travel": [],
-        "missing": [
-          "spedizione Farmacia Iris Diana: costo di spedizione sconosciuto (non è gratis)"
-        ],
-        "warnings": []
-      },
-      {
-        "total": null,
-        "known_cost": 64.75,
-        "complete": false,
-        "reliability": "incompleta",
-        "mode": "E",
-        "mode_label": "Tutto online a domicilio da più farmacie",
-        "n_pharmacies": 2,
-        "pharmacies": [
-          "farmaciairisdiana",
-          "farmastrike"
-        ],
-        "products_cost": 58.76,
-        "shipping_cost": 5.99,
-        "pickup_cost": 0.0,
-        "travel_cost": 0.0,
-        "items": [
-          {
-            "product_id": "P001",
-            "product_name": "Uriage Xémose Olio Detergente",
-            "channel": "domicilio",
-            "seller": "farmastrike",
-            "seller_name": "FarmaStrike",
-            "price": 16.1,
-            "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
-            "match_level": "ID",
-            "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
-          },
-          {
-            "product_id": "P003",
-            "product_name": "Ceramol 311 Lipocrema",
-            "channel": "domicilio",
-            "seller": "farmaciairisdiana",
-            "seller_name": "Farmacia Iris Diana",
-            "price": 16.42,
-            "url": "https://farmaciairisdiana.it/prodotti-per-la-cute/35081-ceramol-lipocrema-311-100-ml-8029408107014.html",
-            "match_level": "ID",
-            "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
-          },
-          {
-            "product_id": "P004",
-            "product_name": "Ceramol Crema Mani 311",
-            "channel": "domicilio",
-            "seller": "farmastrike",
-            "seller_name": "FarmaStrike",
-            "price": 10.59,
-            "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
-            "match_level": "ID",
-            "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
-          },
-          {
-            "product_id": "P005",
-            "product_name": "La Roche-Posay Anthelios UVMune 400 Invisible Fluid SPF50+",
-            "channel": "domicilio",
-            "seller": "farmastrike",
-            "seller_name": "FarmaStrike",
-            "price": 15.65,
-            "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
-            "match_level": "ID",
-            "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
-          }
-        ],
-        "orders": [
-          {
-            "channel": "domicilio",
-            "seller": "farmastrike",
-            "seller_name": "FarmaStrike",
-            "subtotal": 42.34,
-            "products": [
-              "P001",
-              "P004",
-              "P005"
-            ],
-            "shipping": 5.99,
-            "free_shipping": false,
-            "shipping_notes": [],
-            "shipping_reliability": "alta"
-          },
-          {
-            "channel": "domicilio",
-            "seller": "farmaciairisdiana",
-            "seller_name": "Farmacia Iris Diana",
-            "subtotal": 16.42,
-            "products": [
-              "P003"
-            ],
-            "shipping": null,
-            "free_shipping": false,
-            "shipping_notes": [
-              "costo di spedizione sconosciuto (non è gratis)"
-            ],
-            "shipping_reliability": "sconosciuta"
-          }
-        ],
-        "travel": [],
-        "missing": [
-          "spedizione Farmacia Iris Diana: costo di spedizione sconosciuto (non è gratis)"
-        ],
-        "warnings": []
-      },
-      {
-        "total": null,
-        "known_cost": 64.84,
-        "complete": false,
-        "reliability": "incompleta",
-        "mode": "E",
-        "mode_label": "Tutto online a domicilio da più farmacie",
-        "n_pharmacies": 2,
-        "pharmacies": [
-          "alpifarma",
-          "farmaciairisdiana"
-        ],
-        "products_cost": 59.85,
-        "shipping_cost": 4.99,
-        "pickup_cost": 0.0,
-        "travel_cost": 0.0,
-        "items": [
-          {
-            "product_id": "P001",
-            "product_name": "Uriage Xémose Olio Detergente",
-            "channel": "domicilio",
-            "seller": "alpifarma",
-            "seller_name": "Alpifarma",
-            "price": 12.31,
-            "url": "https://www.alpifarma.it/dermatologici-corpo/3282-uriage-xemose-huile-lavante-olio-detergente-lenitivo-1-litro-3661434003370.html",
-            "match_level": "ID",
-            "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
-          },
-          {
-            "product_id": "P003",
-            "product_name": "Ceramol 311 Lipocrema",
-            "channel": "domicilio",
-            "seller": "farmaciairisdiana",
-            "seller_name": "Farmacia Iris Diana",
-            "price": 16.42,
-            "url": "https://farmaciairisdiana.it/prodotti-per-la-cute/35081-ceramol-lipocrema-311-100-ml-8029408107014.html",
-            "match_level": "ID",
-            "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
-          },
-          {
-            "product_id": "P004",
-            "product_name": "Ceramol Crema Mani 311",
-            "channel": "domicilio",
-            "seller": "alpifarma",
-            "seller_name": "Alpifarma",
-            "price": 13.59,
-            "url": "https://www.alpifarma.it/creme-idratanti/26683-ceramol-crema-mani-100ml-8029408093058.html",
-            "match_level": "ID",
-            "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
-          },
-          {
-            "product_id": "P005",
-            "product_name": "La Roche-Posay Anthelios UVMune 400 Invisible Fluid SPF50+",
-            "channel": "domicilio",
-            "seller": "farmaciairisdiana",
-            "seller_name": "Farmacia Iris Diana",
-            "price": 17.53,
-            "url": "https://farmaciairisdiana.it/Solari-Per-Il-Corpo/30014-anthelios-fluido-uvm50-s-prof-3337875797597.html",
-            "match_level": "ID",
-            "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
-          }
-        ],
-        "orders": [
-          {
-            "channel": "domicilio",
-            "seller": "alpifarma",
-            "seller_name": "Alpifarma",
-            "subtotal": 25.9,
-            "products": [
-              "P001",
-              "P004"
-            ],
-            "shipping": 4.99,
-            "free_shipping": false,
-            "shipping_notes": [],
-            "shipping_reliability": "alta"
-          },
-          {
-            "channel": "domicilio",
-            "seller": "farmaciairisdiana",
-            "seller_name": "Farmacia Iris Diana",
-            "subtotal": 33.95,
-            "products": [
-              "P003",
               "P005"
             ],
             "shipping": null,
@@ -6976,7 +6767,7 @@
             "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P003",
@@ -6988,7 +6779,7 @@
             "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P004",
@@ -7000,7 +6791,7 @@
             "url": "https://farmaciairisdiana.it/Nutrienti-e-lenitivi/34990-ceramol-311-crema-mani-100-ml-8029408093058.html",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P005",
@@ -7012,7 +6803,7 @@
             "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           }
         ],
         "orders": [
@@ -7081,7 +6872,7 @@
             "url": "https://www.alpifarma.it/dermatologici-corpo/3282-uriage-xemose-huile-lavante-olio-detergente-lenitivo-1-litro-3661434003370.html",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P003",
@@ -7093,7 +6884,7 @@
             "url": "https://www.redcare.it/cosmetici-igiene/IT980512762/ceramol-lipocrema-311.htm",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P004",
@@ -7105,7 +6896,7 @@
             "url": "https://farmaciairisdiana.it/Nutrienti-e-lenitivi/34990-ceramol-311-crema-mani-100-ml-8029408093058.html",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           },
           {
             "product_id": "P005",
@@ -7117,7 +6908,7 @@
             "url": "https://farmaciairisdiana.it/Solari-Per-Il-Corpo/30014-anthelios-fluido-uvm50-s-prof-3337875797597.html",
             "match_level": "ID",
             "availability": "DISPONIBILE",
-            "scraped_at": "2026-12-26T13:52:44Z"
+            "scraped_at": "2026-12-27T14:06:04Z"
           }
         ],
         "orders": [
@@ -7157,6 +6948,214 @@
             "products": [
               "P004",
               "P005"
+            ],
+            "shipping": null,
+            "free_shipping": false,
+            "shipping_notes": [
+              "costo di spedizione sconosciuto (non è gratis)"
+            ],
+            "shipping_reliability": "sconosciuta"
+          }
+        ],
+        "travel": [],
+        "missing": [
+          "spedizione Farmacia Iris Diana: costo di spedizione sconosciuto (non è gratis)"
+        ],
+        "warnings": []
+      },
+      {
+        "total": null,
+        "known_cost": 65.76,
+        "complete": false,
+        "reliability": "incompleta",
+        "mode": "E",
+        "mode_label": "Tutto online a domicilio da più farmacie",
+        "n_pharmacies": 2,
+        "pharmacies": [
+          "farmaciairisdiana",
+          "farmastrike"
+        ],
+        "products_cost": 59.77,
+        "shipping_cost": 5.99,
+        "pickup_cost": 0.0,
+        "travel_cost": 0.0,
+        "items": [
+          {
+            "product_id": "P001",
+            "product_name": "Uriage Xémose Olio Detergente",
+            "channel": "domicilio",
+            "seller": "farmastrike",
+            "seller_name": "FarmaStrike",
+            "price": 16.1,
+            "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
+            "match_level": "ID",
+            "availability": "DISPONIBILE",
+            "scraped_at": "2026-12-27T14:06:04Z"
+          },
+          {
+            "product_id": "P003",
+            "product_name": "Ceramol 311 Lipocrema",
+            "channel": "domicilio",
+            "seller": "farmastrike",
+            "seller_name": "FarmaStrike",
+            "price": 15.55,
+            "url": "https://farmastrike.it/ceramol-lipocrema-311-100ml-0",
+            "match_level": "ID",
+            "availability": "DISPONIBILE",
+            "scraped_at": "2026-12-27T14:06:04Z"
+          },
+          {
+            "product_id": "P004",
+            "product_name": "Ceramol Crema Mani 311",
+            "channel": "domicilio",
+            "seller": "farmastrike",
+            "seller_name": "FarmaStrike",
+            "price": 10.59,
+            "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
+            "match_level": "ID",
+            "availability": "DISPONIBILE",
+            "scraped_at": "2026-12-27T14:06:04Z"
+          },
+          {
+            "product_id": "P005",
+            "product_name": "La Roche-Posay Anthelios UVMune 400 Invisible Fluid SPF50+",
+            "channel": "domicilio",
+            "seller": "farmaciairisdiana",
+            "seller_name": "Farmacia Iris Diana",
+            "price": 17.53,
+            "url": "https://farmaciairisdiana.it/Solari-Per-Il-Corpo/30014-anthelios-fluido-uvm50-s-prof-3337875797597.html",
+            "match_level": "ID",
+            "availability": "DISPONIBILE",
+            "scraped_at": "2026-12-27T14:06:04Z"
+          }
+        ],
+        "orders": [
+          {
+            "channel": "domicilio",
+            "seller": "farmastrike",
+            "seller_name": "FarmaStrike",
+            "subtotal": 42.24,
+            "products": [
+              "P001",
+              "P003",
+              "P004"
+            ],
+            "shipping": 5.99,
+            "free_shipping": false,
+            "shipping_notes": [],
+            "shipping_reliability": "alta"
+          },
+          {
+            "channel": "domicilio",
+            "seller": "farmaciairisdiana",
+            "seller_name": "Farmacia Iris Diana",
+            "subtotal": 17.53,
+            "products": [
+              "P005"
+            ],
+            "shipping": null,
+            "free_shipping": false,
+            "shipping_notes": [
+              "costo di spedizione sconosciuto (non è gratis)"
+            ],
+            "shipping_reliability": "sconosciuta"
+          }
+        ],
+        "travel": [],
+        "missing": [
+          "spedizione Farmacia Iris Diana: costo di spedizione sconosciuto (non è gratis)"
+        ],
+        "warnings": []
+      },
+      {
+        "total": null,
+        "known_cost": 65.87,
+        "complete": false,
+        "reliability": "incompleta",
+        "mode": "E",
+        "mode_label": "Tutto online a domicilio da più farmacie",
+        "n_pharmacies": 2,
+        "pharmacies": [
+          "farmaciairisdiana",
+          "farmastrike"
+        ],
+        "products_cost": 59.88,
+        "shipping_cost": 5.99,
+        "pickup_cost": 0.0,
+        "travel_cost": 0.0,
+        "items": [
+          {
+            "product_id": "P001",
+            "product_name": "Uriage Xémose Olio Detergente",
+            "channel": "domicilio",
+            "seller": "farmastrike",
+            "seller_name": "FarmaStrike",
+            "price": 16.1,
+            "url": "https://farmastrike.it/xemose-olio-detlenitivo1lt",
+            "match_level": "ID",
+            "availability": "DISPONIBILE",
+            "scraped_at": "2026-12-27T14:06:04Z"
+          },
+          {
+            "product_id": "P003",
+            "product_name": "Ceramol 311 Lipocrema",
+            "channel": "domicilio",
+            "seller": "farmaciairisdiana",
+            "seller_name": "Farmacia Iris Diana",
+            "price": 17.54,
+            "url": "https://farmaciairisdiana.it/prodotti-per-la-cute/35081-ceramol-lipocrema-311-100-ml-8029408107014.html",
+            "match_level": "ID",
+            "availability": "DISPONIBILE",
+            "scraped_at": "2026-12-27T14:06:04Z"
+          },
+          {
+            "product_id": "P004",
+            "product_name": "Ceramol Crema Mani 311",
+            "channel": "domicilio",
+            "seller": "farmastrike",
+            "seller_name": "FarmaStrike",
+            "price": 10.59,
+            "url": "https://farmastrike.it/ceramol-crema-311-mani-100ml",
+            "match_level": "ID",
+            "availability": "DISPONIBILE",
+            "scraped_at": "2026-12-27T14:06:04Z"
+          },
+          {
+            "product_id": "P005",
+            "product_name": "La Roche-Posay Anthelios UVMune 400 Invisible Fluid SPF50+",
+            "channel": "domicilio",
+            "seller": "farmastrike",
+            "seller_name": "FarmaStrike",
+            "price": 15.65,
+            "url": "https://farmastrike.it/anthelios-uvm-flinv50-sp",
+            "match_level": "ID",
+            "availability": "DISPONIBILE",
+            "scraped_at": "2026-12-27T14:06:04Z"
+          }
+        ],
+        "orders": [
+          {
+            "channel": "domicilio",
+            "seller": "farmastrike",
+            "seller_name": "FarmaStrike",
+            "subtotal": 42.34,
+            "products": [
+              "P001",
+              "P004",
+              "P005"
+            ],
+            "shipping": 5.99,
+            "free_shipping": false,
+            "shipping_notes": [],
+            "shipping_reliability": "alta"
+          },
+          {
+            "channel": "domicilio",
+            "seller": "farmaciairisdiana",
+            "seller_name": "Farmacia Iris Diana",
+            "subtotal": 17.54,
+            "products": [
+              "P003"
             ],
             "shipping": null,
             "free_shipping": false,
@@ -7674,7 +7673,7 @@
       "source": "Nominatim (© OpenStreetMap contributors)",
       "display_name": "Milano, Rodano, Milano, Lombardia, 20121, Italia"
     },
-    "fetched_at": "2026-12-20T12:57:34Z",
+    "fetched_at": "2026-12-27T14:06:03Z",
     "attribution": "© OpenStreetMap contributors (ODbL)",
     "travel": {
       "mode": "mezzi_pubblici",
@@ -8527,8 +8526,8 @@
     }
   ],
   "last_attempt": {
-    "at": "2026-12-26T13:52:44Z",
+    "at": "2026-12-27T14:06:04Z",
     "status": "OK"
   },
-  "run_id": "run-20261226T135244Z"
+  "run_id": "run-20261227T140604Z"
 }
